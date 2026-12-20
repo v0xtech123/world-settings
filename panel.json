@@ -1,7 +1,8 @@
 {
- "christmas": true,
+ "christmas": false,
  "halloween": false,
  "radio": 95,
+ "playlist": "main",
  "posters": 0,
  "slots": [
   null,
