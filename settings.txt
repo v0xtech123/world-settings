@@ -1,0 +1,4 @@
+christmas=on
+halloween=off
+radio=95
+posters=0

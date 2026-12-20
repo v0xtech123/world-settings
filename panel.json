@@ -1,0 +1,14 @@
+{
+ "christmas": true,
+ "halloween": false,
+ "radio": 95,
+ "posters": 0,
+ "slots": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ]
+}
