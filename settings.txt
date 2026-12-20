@@ -1,5 +1,5 @@
 christmas=off
 halloween=off
-radio=95
+radio=65
 playlist=main
 posters=0
