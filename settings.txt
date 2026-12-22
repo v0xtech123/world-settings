@@ -1,4 +1,4 @@
-christmas=on
+christmas=off
 halloween=off
 radio=40
 playlist=main
